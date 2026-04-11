@@ -12,6 +12,30 @@ the following form: YYYY.0M.0D.
 - Fixed broken links
 - Disabled AI features globally
 
+## 2026.04.10
+
+### Added
+
+- Implemented proof-of-concept for GameScoreboard component
+- Added core methods for managing scores (adding, removing, viewing)
+- Created a main method to demonstrate usage of the component
+
+### Notes
+
+- Focused on building a simple working version to show that the design is feasible
+
+## 2026.04.08
+
+### Added
+
+- Designed a GameScoreboard component
+- Designed a PlayerStatsLog component
+- Designed a PracticeSessionTracker component
+
+### Notes
+
+- Brainstormed multiple component ideas and selected GameScoreboard as the most practical for implementation
+
 ## [2024.12.30]
 
 - Added table-based rubrics to all 6 parts of the project
